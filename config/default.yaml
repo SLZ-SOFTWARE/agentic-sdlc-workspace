@@ -1,0 +1,13 @@
+workspace: .
+database: runtime/agentic-sdlc.sqlite3
+ai:
+  provider: "${ASDLC_AI_PROVIDER}"
+  base_url: "${ASDLC_AI_BASE_URL}"
+  model: "${ASDLC_AI_MODEL}"
+jira:
+  base_url: "${JIRA_BASE_URL}"
+  project_key: "${JIRA_PROJECT_KEY}"
+scheduler:
+  enabled: false
+  interval_minutes: 30
+  max_tasks_per_run: 5
